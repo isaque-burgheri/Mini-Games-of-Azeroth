@@ -29,7 +29,7 @@ Detalhes de acessibilidade: nenhum item é diferenciado só por cor — forma, s
 
 | Linhas de Nazjatar | Runas de Nazjatar | Guia do Loh |
 |---|---|---|
-| ![Linhas de Nazjatar](screenshots/linhas.jpg) | ![Runas de Nazjatar](screenshots/runas.jpg) | ![Guia do Loh](screenshots/loh.jpg) |
+| ![Linhas de Nazjatar](https://raw.githubusercontent.com/isaque-burgheri/Mini-Games-of-Azeroth/main/screenshots/linhas.jpg) | ![Runas de Nazjatar](https://raw.githubusercontent.com/isaque-burgheri/Mini-Games-of-Azeroth/main/screenshots/runas.jpg) | ![Guia do Loh](https://raw.githubusercontent.com/isaque-burgheri/Mini-Games-of-Azeroth/main/screenshots/loh.jpg) |
 
 ## Como rodar localmente
 
